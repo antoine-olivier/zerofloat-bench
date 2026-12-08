@@ -1,0 +1,13 @@
+# Strictly exclude private evaluation seeds from any git commit
+private_local_only.json
+*private_vault*.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/

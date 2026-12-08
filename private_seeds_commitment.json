@@ -1,0 +1,308 @@
+{
+  "families": [
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "6342d5c210f3ce0cb5f047fd53f24a74fcdec01e63477cc8c7cce4c32e6635ef",
+          "size": 60,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "7f399f3ceffa9095b85b9a8e23b898f1778bd028dda4d94bd6113cc6fafb7345",
+          "size": 60,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "1db445e89bb4c4302a317d380cd61fc27f279cbcc80a04bd4fe963bb4b4caa61",
+          "size": 60,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "1bfeee0584a55364295f9125e41d9c99afda030532909258fe7b77da8c61a2e3",
+          "size": 60,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "23abf67af4799f7c8ddf611f0c682cbaed5e4bb47d75ba44745af47a2dafd478",
+          "size": 60,
+          "slot": 4
+        }
+      ],
+      "family_id": "F01_weighted_sidon_avoid"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "28ae12f22bed0051788ab82d069f67c4b9a4da10910aacddf8317b1608b3709e",
+          "size": 16,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "23a034da70dba4a3d6da40d0dd88ce2eee0f84c139cdb34f718cbbc3597cd774",
+          "size": 16,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "da8a3ac24b6ae280bae6ebbfe526a54e4e1939ef5bb3a7aa5d5c79b0a8c90cd8",
+          "size": 16,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "5bf52d6fd0f840a5bb98c4cd6691de79e6abe206e52c53efcda90307b5c3ce02",
+          "size": 16,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "9ac5394269e6895960ff5f25485165d19c68cc95823c47cf3939b951284d51ea",
+          "size": 16,
+          "slot": 4
+        }
+      ],
+      "family_id": "F02_ramsey_edge_coloring"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "e79c289e9f9c066b3764fb1aab11f979f24a5da1e75e3a364275b3ea8b84d695",
+          "size": 8,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "30af19fbd43018b876fcdd090d8844244e0169bdaa69fbe08d35dc12c81db7f1",
+          "size": 8,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "cc2076d1feaf46e47b9e1ce0db08e03641714a176ec2727eb647978457cb6385",
+          "size": 8,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "fc3c535e7c82e0c39037b739073d0a27c59048527b1b74785857b358b03f7c6f",
+          "size": 8,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "524619d38471d269222032c5a4ac9aa96a55178ac7c58de7adb66c4d18c1ac5f",
+          "size": 8,
+          "slot": 4
+        }
+      ],
+      "family_id": "F03_lee_parity_code"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "136990405a7c36fe2fefef92abad440167c8a8fa7acd7c418ea9b8dd4a046b6b",
+          "size": 24,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "f2a941262090f4614c57b64344034870cfca5aaaec4bc62db3b45d2311f27c2d",
+          "size": 24,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "dcb5f1e7f314a129984336d4b78d0a37322193d21a78e40d23e974b8296e35c6",
+          "size": 24,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "00dd2ec151ea00144a2067bf59f490e6bc96c9f29cbc200a1160b6e8322f939b",
+          "size": 24,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "0ab00f2bdd417d8fe17c6ebfa03c3f177b87b670891a98ea4aa49e92605afc89",
+          "size": 24,
+          "slot": 4
+        }
+      ],
+      "family_id": "F04_autocorr_diff_base"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "f3d7432cc5c0f18998a566edad932ccfe5f3d5d137afbeacd1272a7e6d5e3342",
+          "size": 10,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "c3ccd4ad3e76776694db608e0df15f5325895c5076c8263b47e1b86e682bb4f3",
+          "size": 10,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "e026c3d19baba86a0ea3211917adc6738390749bb4be1baa2ec91cb26b29fd2e",
+          "size": 10,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "6d6e815c3ff872dec2a45b03fceff45a19a9ad4851925e55a0ec8247c1589c86",
+          "size": 10,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "256b8118f07b641d8ac314e1651de6d594380379cef02a0abd9867fbe7f6ae64",
+          "size": 10,
+          "slot": 4
+        }
+      ],
+      "family_id": "F05_sparse_ternary_det"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "76750d7eef74413f70e60d7c688ffd6c2d1fb5211efe4734ee950d691ae08064",
+          "size": 14,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "41d4d853ad4086eda29249b1b3956adf5a7bf2f9d93cc660a4717fa5b27c74ea",
+          "size": 14,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "e6718b3486c3fda5dc6768d792189c2d692e4c34ff0a15ce4eb6169722e7db46",
+          "size": 14,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "e22b2b9a3970bd627a3908989ed1e1816c12da9c0c1e5eec0a27bd2d3946183a",
+          "size": 14,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "3fbc6c4e04195e25e166dd983b200a4c325442b781cfba6226b69bf8c2d09df4",
+          "size": 14,
+          "slot": 4
+        }
+      ],
+      "family_id": "F06_grid_no_collinear_isosceles"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "a742956ae01e74d0fe52f3d0e4c74f38ebd4f5bb3a06ac4f35e72963f5e6ec15",
+          "size": 14,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "6e2c01e4bb05b6b44f16950547275b16045d662c0579734d8236584b766663ff",
+          "size": 14,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "d342f967b7cb827a465b30fee6419cde0b511eb795e07bfb2dc9580bb04f7873",
+          "size": 14,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "0fe9be5321c050b9c45f16e07ce29ba5ee39d886a964188b3e714d19c0eb9410",
+          "size": 14,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "7fa2676612dbde2e907597445d420eeb56b4fe47bcd1a2f7ebb1f44bcc73a448",
+          "size": 14,
+          "slot": 4
+        }
+      ],
+      "family_id": "F07_pattern_avoid_perm_stat"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "08dbfbd9cfab98810fa7a558ab0c8a616f55b90c33f52a719f878d50a710af4b",
+          "size": 32,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "0c6746f32b375d46ffd610fbbf0eb55c1ac095bc6eb52cc82d5fd28a65327bcf",
+          "size": 32,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "bc3fe9881ee18f7d8006daeeb2223066386bd16a93c0d4f1b3a767bfb73294f2",
+          "size": 32,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "b4ad9b6efc56fb66496cbb26a56ddec1eb8af1ae7701fb40fc98719c54a025d4",
+          "size": 32,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "67f8cae9e8e0205bb720dbe29b81330ad305ba427d7391ba4c8f56ed68c35b85",
+          "size": 32,
+          "slot": 4
+        }
+      ],
+      "family_id": "F08_littlewood_l4_merit"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "8a1039350c0143d68fc0df82dce3ceb00ef176f3086013c8fb8ba70c7063c339",
+          "size": 48,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "af338257a9e36357d6cefee519d5254bf75be9dc7fbf98bec5bdf03caec815a4",
+          "size": 48,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "e34bc8067b2b5fa85c15d0bba2c88da7e48082c4124d769362de5f565c388e02",
+          "size": 48,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "10be4c3708105ea101363e6fbedd67e229d876f23ed4ee5821e96d8b5ac14920",
+          "size": 48,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "9cf59f5e78990b81a43f40c117a655da40aa287ec6c4dea6a593d19a3a1bf2ab",
+          "size": 48,
+          "slot": 4
+        }
+      ],
+      "family_id": "F09_constrained_debruijn_cover"
+    },
+    {
+      "commitments": [
+        {
+          "commitment_sha256": "2c3cdd9f7c856a83d0edc580cc2f1d41984de99cb49f46f3ea48733ac98b8574",
+          "size": 20,
+          "slot": 0
+        },
+        {
+          "commitment_sha256": "4974e14750614427d7ecbe8983d277f7344fa1ed9b380b1974a2251dfcd4f3b6",
+          "size": 20,
+          "slot": 1
+        },
+        {
+          "commitment_sha256": "626ef77d241f3aa2e1b64943736d623fe9d2f8a0b3e9a8153b50dc429435a2bc",
+          "size": 20,
+          "slot": 2
+        },
+        {
+          "commitment_sha256": "7007d2ba8c1d5179fa4cc694c4d01b5e973e3d328e9cd772a9f76740e3949135",
+          "size": 20,
+          "slot": 3
+        },
+        {
+          "commitment_sha256": "7b4ec957a39221e839411c2552c7f7634fb214586a299ec1f4ceb4bd945de134",
+          "size": 20,
+          "slot": 4
+        }
+      ],
+      "family_id": "F10_frac_chromatic_dual_cert"
+    }
+  ],
+  "hash_algorithm": "SHA-256",
+  "note": "Public cryptographic commitment to 50 sealed private evaluation seeds (5 per family). Plaintext seeds are NOT included.",
+  "preimage_format": "OpenConstruct-10|<family_id>|slot=<k>|size=<size>|seed=<int>|salt=<32hex>",
+  "schema": "openconstruct-10.private-seed-commitment.v1"
+}

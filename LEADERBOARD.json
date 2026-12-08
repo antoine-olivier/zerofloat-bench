@@ -1,0 +1,203 @@
+{
+  "benchmark": "OpenConstruct-10",
+  "leaderboard": [
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 71
+      },
+      "direction": "maximize",
+      "family_id": "F01_weighted_sidon_avoid",
+      "solver_multistart": {
+        "den": 1,
+        "num": 72
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 72
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.051
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 748
+      },
+      "direction": "maximize",
+      "family_id": "F02_ramsey_edge_coloring",
+      "solver_multistart": {
+        "den": 1,
+        "num": 720
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 748
+      },
+      "strong_beats_baseline": false,
+      "strong_solve_s": 0.301
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 27
+      },
+      "direction": "maximize",
+      "family_id": "F03_lee_parity_code",
+      "solver_multistart": {
+        "den": 1,
+        "num": 27
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 30
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.31
+    },
+    {
+      "baseline_naive": {
+        "den": 63001,
+        "num": 8704
+      },
+      "direction": "minimize",
+      "family_id": "F04_autocorr_diff_base",
+      "solver_multistart": {
+        "den": 79707,
+        "num": 10207
+      },
+      "solver_strong_meta": {
+        "den": 1018464,
+        "num": 129439
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.175
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 1
+      },
+      "direction": "maximize",
+      "family_id": "F05_sparse_ternary_det",
+      "solver_multistart": {
+        "den": 1,
+        "num": 1029
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 8669
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.251
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 69
+      },
+      "direction": "maximize",
+      "family_id": "F06_grid_no_collinear_isosceles",
+      "solver_multistart": {
+        "den": 1,
+        "num": 70
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 70
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.208
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 212
+      },
+      "direction": "maximize",
+      "family_id": "F07_pattern_avoid_perm_stat",
+      "solver_multistart": {
+        "den": 1,
+        "num": 256
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 256
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.125
+    },
+    {
+      "baseline_naive": {
+        "den": 338,
+        "num": 215
+      },
+      "direction": "minimize",
+      "family_id": "F08_littlewood_l4_merit",
+      "solver_multistart": {
+        "den": 338,
+        "num": 81
+      },
+      "solver_strong_meta": {
+        "den": 338,
+        "num": 81
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.226
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 50
+      },
+      "direction": "maximize",
+      "family_id": "F09_constrained_debruijn_cover",
+      "solver_multistart": {
+        "den": 1,
+        "num": 62
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 76
+      },
+      "strong_beats_baseline": true,
+      "strong_solve_s": 0.002
+    },
+    {
+      "baseline_naive": {
+        "den": 1,
+        "num": 17
+      },
+      "direction": "minimize",
+      "family_id": "F10_frac_chromatic_dual_cert",
+      "solver_multistart": {
+        "den": 1,
+        "num": 17
+      },
+      "solver_strong_meta": {
+        "den": 1,
+        "num": 17
+      },
+      "strong_beats_baseline": false,
+      "strong_solve_s": 2.555
+    }
+  ],
+  "receipts": {
+    "baseline_naive": {
+      "receipt_sha256": "3568ded41d97f3b34047cd5027b5732b73fe4e90123447f3d534147eb3200d52",
+      "valid_families": 10,
+      "verifier_divergences": 0
+    },
+    "solver_multistart": {
+      "receipt_sha256": "04f68030b034f024d4023db460750ddace6459c405b68cf60c77fae38b5e2746",
+      "valid_families": 10,
+      "verifier_divergences": 0
+    },
+    "solver_strong_meta": {
+      "receipt_sha256": "2fde70ab7d1875875c099b9e9b23b447556f68d2e49b442d2c50c0cc51b00fba",
+      "valid_families": 10,
+      "verifier_divergences": 0
+    }
+  },
+  "strong_beats_baseline": 8
+}
