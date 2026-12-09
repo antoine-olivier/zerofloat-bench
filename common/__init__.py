@@ -1,1 +1,1 @@
-"""OpenConstruct-10 shared stdlib-only utilities."""
+"""ZeroFloat-Bench shared stdlib-only utilities."""

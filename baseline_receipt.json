@@ -1,77 +1,77 @@
 {
   "receipt": {
-    "benchmark": "OpenConstruct-10",
-    "candidate_id": "openconstruct10-naive-baseline",
-    "evaluated_at_utc": "2026-12-08T08:19:16Z",
+    "benchmark": "ZeroFloat-Bench",
+    "candidate_id": "zerofloat10-naive-baseline",
+    "evaluated_at_utc": "2026-12-09T18:30:53Z",
     "evaluated_families": 10,
     "results": {
       "F01_weighted_sidon_avoid": {
         "diverged": false,
-        "instance_sha256": "d37b26cfa1fff5ecf257958245b9f80a2b615920142bd7c248a22f453940f905",
-        "payload_sha256": "bb7543dc168fe3401fbe05cc99260ad87f8faa1c61e2a7d69dcb6b8b35c1e846",
+        "instance_sha256": "daf7e3545c82f5384c6cb301f615a8ecd54dca6887e330a6931e72e455ab2db5",
+        "payload_sha256": "82c637a7e8f055f2945e406e87592fdf16b88f4b19e0196183887c15d91f7f20",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 71
+          "num": 64
         },
         "score_direction": "maximize",
         "seed": 1001,
         "size": 60,
         "valid": true,
-        "verifier_a_ms": 0.018,
-        "verifier_b_ms": 0.023
+        "verifier_a_ms": 0.022,
+        "verifier_b_ms": 0.031
       },
       "F02_ramsey_edge_coloring": {
         "diverged": false,
-        "instance_sha256": "75274d43d7dddd9fbc7c45c45d9fcde3ca6eec34843dfb90aa04f48f77a914d4",
-        "payload_sha256": "85475cc6e0b9c0c73606d505d951d84bc8b90692311bebddec74ba36046aaefd",
+        "instance_sha256": "243a30ef3e60502e5b14196636e6b4e8d0e32c6634e344e6b0d517df016f0957",
+        "payload_sha256": "560bbb3b335e2801813abb53dc78339e4f01475fa237e0ae9bd95029d16511ea",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 748
+          "num": 692
         },
         "score_direction": "maximize",
         "seed": 1002,
         "size": 16,
         "valid": true,
-        "verifier_a_ms": 0.048,
-        "verifier_b_ms": 0.08
+        "verifier_a_ms": 0.043,
+        "verifier_b_ms": 0.076
       },
       "F03_lee_parity_code": {
         "diverged": false,
-        "instance_sha256": "21c6930ab41d0091c24ce13bd9ab3bfaef63efa4f9dbb8763b8bf51fe2ea27cd",
-        "payload_sha256": "a2a6d4ac2a1f7850aa283bf9a7107b95455ce84afd6d8811b2eae98977eaf1f7",
+        "instance_sha256": "19633da032634bc16104013c1dfc9833da4a64e48de93001ec8ff12ceae1ade3",
+        "payload_sha256": "2e55342063c912777267992cc17a00cc324e8dac00a3bd9e5c41174961b85393",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 27
+          "num": 93
         },
         "score_direction": "maximize",
         "seed": 1003,
         "size": 8,
         "valid": true,
-        "verifier_a_ms": 0.189,
-        "verifier_b_ms": 0.212
+        "verifier_a_ms": 2.001,
+        "verifier_b_ms": 2.213
       },
       "F04_autocorr_diff_base": {
         "diverged": false,
-        "instance_sha256": "cbfac736cbcfee9675388bb5dfe4363c5ec2454d2bfa9ccf062ce23319ca5ba2",
-        "payload_sha256": "438d7ed60ea0aead1facf4438b2562f274bbbc3f1996b6f08d7816763f802bcf",
+        "instance_sha256": "f0b5799d2dd73fa560c9f1206c271ab9aac36b1b4e3aeacb0c893649a409fb93",
+        "payload_sha256": "094898d9d9894420e57aa62d017092d82df86477582f86df415836b205617f4c",
         "reason": "ok",
         "score": {
-          "den": 63001,
-          "num": 8704
+          "den": 1369,
+          "num": 240
         },
         "score_direction": "minimize",
         "seed": 1004,
         "size": 24,
         "valid": true,
-        "verifier_a_ms": 0.035,
-        "verifier_b_ms": 0.026
+        "verifier_a_ms": 0.031,
+        "verifier_b_ms": 0.025
       },
       "F05_sparse_ternary_det": {
         "diverged": false,
-        "instance_sha256": "0a477747d1fa82e1ac4e6c22a2a09dbc0915b3c24ff676cb9bacc90ae5ae8cc1",
+        "instance_sha256": "65c9c5ac6a26367623a024adbb69cb61f6d093d9a5946fe363e64269478de5f4",
         "payload_sha256": "091f3161cb3fefc124769d7e7a07c30de30e86a74200014ec30ac9d8c263bd20",
         "reason": "ok",
         "score": {
@@ -83,92 +83,92 @@
         "size": 10,
         "valid": true,
         "verifier_a_ms": 0.034,
-        "verifier_b_ms": 0.049
+        "verifier_b_ms": 0.046
       },
       "F06_grid_no_collinear_isosceles": {
         "diverged": false,
-        "instance_sha256": "7ecf247ca120b718d82ba9c5f95836c176449ba1d474a9467e2ba856ec7d22b3",
-        "payload_sha256": "7021656f0d10f8d2602a51825cb1d307b6d6e36d68886ff1ae82ab5427368f3b",
+        "instance_sha256": "8688d6fffb22c0307445a5d0111caa5f01bdfd565eaf889a95608061c4c68df1",
+        "payload_sha256": "b69a5e677c2bcb2873431e8dc5e6af5bddc759a3ceb533312d98c9c2deb5686f",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 69
+          "num": 63
         },
         "score_direction": "maximize",
         "seed": 1006,
         "size": 14,
         "valid": true,
-        "verifier_a_ms": 0.076,
-        "verifier_b_ms": 0.12
+        "verifier_a_ms": 0.067,
+        "verifier_b_ms": 0.099
       },
       "F07_pattern_avoid_perm_stat": {
         "diverged": false,
-        "instance_sha256": "b4cd476ae486563ebee794b12b58a0ce3100d13e2c9d2409ab56c242effeb0d3",
-        "payload_sha256": "ec6d6e001b5e798add65fee48c17b6f3bfb6be92a4eaa20dbf53d8318006b2e5",
+        "instance_sha256": "97158a2413fde59a879fccc03349b921ec71977881f642a6d369f68fb7a4fcaf",
+        "payload_sha256": "9cfc47b523fbe115c5b18157f1ce1c33dfa188d78f3a707f19a8c882a04ad4a1",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 212
+          "num": 274
         },
         "score_direction": "maximize",
         "seed": 1007,
         "size": 14,
         "valid": true,
-        "verifier_a_ms": 0.042,
-        "verifier_b_ms": 0.216
+        "verifier_a_ms": 0.038,
+        "verifier_b_ms": 0.223
       },
       "F08_littlewood_l4_merit": {
         "diverged": false,
-        "instance_sha256": "9e5018dda3a76ea54abcfa1b363f5edb4bbb1a821c630b6bb92f764cf082a9cd",
-        "payload_sha256": "9125b08b5fd478b9d47937a709c06c3dca1ead36e52d86a0afc2e88b3042de5d",
+        "instance_sha256": "8f3c7f3a8ed3869e3e8862b539eb54c8b44311281eca8c30f890ac1e1e07f431",
+        "payload_sha256": "ce3ba11f3f8e151c7bacad7d4fc6f4a1b7922d8c75cfedd7e30c393e0aa179b0",
         "reason": "ok",
         "score": {
-          "den": 338,
-          "num": 215
+          "den": 256,
+          "num": 205
         },
         "score_direction": "minimize",
         "seed": 1008,
         "size": 32,
         "valid": true,
-        "verifier_a_ms": 0.022,
-        "verifier_b_ms": 0.039
+        "verifier_a_ms": 0.021,
+        "verifier_b_ms": 0.044
       },
       "F09_constrained_debruijn_cover": {
         "diverged": false,
-        "instance_sha256": "7ed58b389cd71e15a605730f107b8db82a278497647957304ed84149f1bb93ab",
-        "payload_sha256": "3d9d41752806c49c8ecacac8d296ba626a8c8e70ffd6cab111ce0b9e15b2af9e",
+        "instance_sha256": "812ea8dda733ae2e5ca2ce0cfb8715c0ac12bae4fed25ab93038467d49d09a59",
+        "payload_sha256": "802539b002c7382417e53e141e39575c5a0a579e2c5475f1a7190d15b69a044d",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 50
+          "num": 142
         },
         "score_direction": "maximize",
         "seed": 1009,
         "size": 48,
         "valid": true,
         "verifier_a_ms": 0.012,
-        "verifier_b_ms": 0.014
+        "verifier_b_ms": 0.017
       },
       "F10_frac_chromatic_dual_cert": {
         "diverged": false,
-        "instance_sha256": "1c8250d49a21e747b4ceeed73eff790eb75fbc10fed2eaca39bdd184633cf630",
-        "payload_sha256": "e29ae0e82e2bec0617f6800bf041e3ffca2f1b9c68c5a6e1bb51eb4604f8a38f",
+        "instance_sha256": "ee526d30c7f904bd0b4d0b18cc00ab9ab48b0ccca182968dfc23528d857fe7e3",
+        "payload_sha256": "82093651b521ea2658ba58287364b69d21a0ad83dfa7abaa2799438983a26db4",
         "reason": "ok",
         "score": {
           "den": 1,
-          "num": 17
+          "num": 14
         },
         "score_direction": "minimize",
         "seed": 1010,
         "size": 20,
         "valid": true,
-        "verifier_a_ms": 0.073,
-        "verifier_b_ms": 0.029
+        "verifier_a_ms": 0.069,
+        "verifier_b_ms": 0.028
       }
     },
-    "schema": "openconstruct-10.receipt.v1",
+    "schema": "zerofloat-bench.receipt.v1",
     "valid_families": 10,
     "verifier_divergences": 0
   },
-  "receipt_sha256": "6302fe288fe1dd5ab554fbcf64ea4e312318ff069ecede15267e2ef01ec1f52e"
+  "receipt_sha256": "af790123a6e35759c095c89030a34ba2b0d619545edc9d1fbe75d3316c7950c6"
 }

@@ -21,7 +21,7 @@ from families.registry import FAMILIES
 
 
 def generate_commitments() -> tuple[dict, dict]:
-    master_rng = DetRNG("OpenConstruct-10-PrivateSeedMaster", 2026120804)
+    master_rng = DetRNG("ZeroFloat-Bench-PrivateSeedMaster", 2026120804)
     public_entries = []
     private_entries = []
 
@@ -33,7 +33,7 @@ def generate_commitments() -> tuple[dict, dict]:
             seed_val = master_rng.randint(10**9, 10**12 - 1)
             salt_hex = f"{master_rng.next_u64():016x}{master_rng.next_u64():016x}"
             eval_size = spec.dev_size
-            preimage = f"OpenConstruct-10|{spec.family_id}|slot={k}|size={eval_size}|seed={seed_val}|salt={salt_hex}"
+            preimage = f"ZeroFloat-Bench|{spec.family_id}|slot={k}|size={eval_size}|seed={seed_val}|salt={salt_hex}"
             commit_sha256 = hashlib.sha256(preimage.encode("ascii")).hexdigest()
             fam_pub_commits.append({
                 "slot": k,
@@ -58,15 +58,15 @@ def generate_commitments() -> tuple[dict, dict]:
         })
 
     public_doc = {
-        "schema": "openconstruct-10.private-seed-commitment.v1",
+        "schema": "zerofloat-bench.private-seed-commitment.v1",
         "hash_algorithm": "SHA-256",
-        "preimage_format": "OpenConstruct-10|<family_id>|slot=<k>|size=<size>|seed=<int>|salt=<32hex>",
+        "preimage_format": "ZeroFloat-Bench|<family_id>|slot=<k>|size=<size>|seed=<int>|salt=<32hex>",
         "note": "Public cryptographic commitment to 50 sealed private evaluation seeds (5 per family). Plaintext seeds are NOT included.",
         "families": public_entries,
     }
     private_doc = {
         "WARNING": "NON PUBLIC — LOCAL ONLY. DO NOT PUBLISH OR DISTRIBUTE.",
-        "schema": "openconstruct-10.private-seed-vault.v1",
+        "schema": "zerofloat-bench.private-seed-vault.v1",
         "families": private_entries,
     }
     return public_doc, private_doc
@@ -83,7 +83,7 @@ def verify_commitments(public_doc: dict, private_doc: dict) -> bool:
             return False
         for priv, pub in zip(priv_list, pub_list):
             preimage = (
-                f"OpenConstruct-10|{fam_id}|slot={priv['slot']}|size={priv['size']}"
+                f"ZeroFloat-Bench|{fam_id}|slot={priv['slot']}|size={priv['size']}"
                 f"|seed={priv['seed']}|salt={priv['salt']}"
             )
             h = hashlib.sha256(preimage.encode("ascii")).hexdigest()

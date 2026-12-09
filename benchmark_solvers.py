@@ -1,4 +1,4 @@
-"""OpenConstruct-10 Multi-Solver Benchmark & Exact Leaderboard.
+"""ZeroFloat-Bench Multi-Solver Benchmark & Exact Leaderboard.
 
 Compares 3 distinct solver tiers across all 10 families on the public dev instances:
   1. baseline_naive       : Honest greedy baseline shipped with each family
@@ -965,7 +965,7 @@ def run_benchmark() -> dict[str, Any]:
         })
 
     return {
-        "benchmark": "OpenConstruct-10",
+        "benchmark": "ZeroFloat-Bench",
         "strong_beats_baseline": strong_beats_baseline,
         "leaderboard": rows,
         "receipts": {
@@ -982,7 +982,7 @@ def run_benchmark() -> dict[str, Any]:
 
 def main() -> int:
     out = run_benchmark()
-    print(f"OpenConstruct-10 Leaderboard — strong_beats_baseline={out['strong_beats_baseline']}/10")
+    print(f"ZeroFloat-Bench Leaderboard — strong_beats_baseline={out['strong_beats_baseline']}/10")
     print(f"{'Family':<34} {'Dir':<4} {'Baseline':<18} {'Multistart':<18} {'Strong Meta':<20} {'Time'}")
     print("-" * 105)
     for r in out["leaderboard"]:

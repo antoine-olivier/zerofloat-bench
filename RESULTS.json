@@ -1,5 +1,5 @@
 {
-  "benchmark": "OpenConstruct-10",
+  "benchmark": "ZeroFloat-Bench",
   "families": {
     "F01_weighted_sidon_avoid": {
       "ast_issues": {
@@ -8,13 +8,13 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 71
+        "num": 64
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 31
+          "num": 24
         },
         "checked": 1024,
         "size": 10
@@ -36,8 +36,8 @@
         },
         {
           "name": "subtle_sidon_violation",
-          "reason_a": "4-term Sidon violation (1,1): (1,1) vs (0,2) sum=2",
-          "reason_b": "4-term rule (1,1) violated at sum 2",
+          "reason_a": "4-term Sidon violation (2,3): (3,0) vs (0,2) sum=6",
+          "reason_b": "4-term rule (2,3) violated at sum 6",
           "rejected_both": true
         },
         {
@@ -51,13 +51,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 142,
+      "fuzz_valid": 141,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.012,
-      "verifier_b_ms": 0.028
+      "verifier_a_ms": 0.014,
+      "verifier_b_ms": 0.032
     },
     "F02_ramsey_edge_coloring": {
       "ast_issues": {
@@ -66,13 +66,13 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 748
+        "num": 692
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 67
+          "num": 56
         },
         "checked": 729,
         "size": 4
@@ -93,8 +93,8 @@
           "rejected_both": true
         },
         {
-          "name": "forbidden_K3_color1",
-          "reason_a": "color 1 contains forbidden K3",
+          "name": "forbidden_C4_color1",
+          "reason_a": "color 1 contains forbidden C4",
           "reason_b": "forbidden subgraph in color 1",
           "rejected_both": true
         },
@@ -109,13 +109,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 312,
+      "fuzz_valid": 317,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.036,
-      "verifier_b_ms": 0.086
+      "verifier_a_ms": 0.034,
+      "verifier_b_ms": 0.079
     },
     "F03_lee_parity_code": {
       "ast_issues": {
@@ -124,15 +124,15 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 27
+        "num": 93
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 8
+          "num": 16
         },
-        "checked": 1412,
+        "checked": 173501,
         "size": 4
       },
       "dev_seed": 1003,
@@ -158,7 +158,7 @@
         },
         {
           "name": "lee_distance_violation",
-          "reason_a": "Lee distance(0,1)=1 < d_min=5",
+          "reason_a": "Lee distance(0,1)=2 < d_min=6",
           "reason_b": "Lee distance below minimum",
           "rejected_both": true
         }
@@ -167,13 +167,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 112,
+      "fuzz_valid": 120,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.199,
-      "verifier_b_ms": 0.225
+      "verifier_a_ms": 1.95,
+      "verifier_b_ms": 2.131
     },
     "F04_autocorr_diff_base": {
       "ast_issues": {
@@ -181,14 +181,14 @@
         "verifier_b": []
       },
       "baseline_score": {
-        "den": 63001,
-        "num": 8704
+        "den": 1369,
+        "num": 240
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
-          "den": 16,
-          "num": 5
+          "den": 25,
+          "num": 8
         },
         "checked": 494,
         "size": 4
@@ -225,13 +225,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 356,
+      "fuzz_valid": 345,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "minimize",
       "score_type": "fraction",
-      "verifier_a_ms": 0.03,
-      "verifier_b_ms": 0.033
+      "verifier_a_ms": 0.028,
+      "verifier_b_ms": 0.031
     },
     "F05_sparse_ternary_det": {
       "ast_issues": {
@@ -283,13 +283,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 42,
+      "fuzz_valid": 38,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
       "verifier_a_ms": 0.031,
-      "verifier_b_ms": 0.065
+      "verifier_b_ms": 0.079
     },
     "F06_grid_no_collinear_isosceles": {
       "ast_issues": {
@@ -298,15 +298,15 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 69
+        "num": 63
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 24
+          "num": 19
         },
-        "checked": 1040,
+        "checked": 475,
         "size": 4
       },
       "dev_seed": 1006,
@@ -346,8 +346,8 @@
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.062,
-      "verifier_b_ms": 0.129
+      "verifier_a_ms": 0.054,
+      "verifier_b_ms": 0.104
     },
     "F07_pattern_avoid_perm_stat": {
       "ast_issues": {
@@ -356,13 +356,13 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 212
+        "num": 274
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 100
+          "num": 112
         },
         "checked": 720,
         "size": 6
@@ -384,8 +384,8 @@
         },
         {
           "name": "forbidden_pattern_embedded",
-          "reason_a": "contains forbidden pattern [2, 0, 1, 3]",
-          "reason_b": "forbidden pattern (2, 0, 1, 3) detected",
+          "reason_a": "contains forbidden pattern [3, 0, 2, 1]",
+          "reason_b": "forbidden pattern (3, 0, 2, 1) detected",
           "rejected_both": true
         },
         {
@@ -399,12 +399,12 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 74,
+      "fuzz_valid": 104,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.04,
+      "verifier_a_ms": 0.033,
       "verifier_b_ms": 0.233
     },
     "F08_littlewood_l4_merit": {
@@ -413,14 +413,14 @@
         "verifier_b": []
       },
       "baseline_score": {
-        "den": 338,
-        "num": 215
+        "den": 256,
+        "num": 205
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
-          "den": 25,
-          "num": 6
+          "den": 1,
+          "num": 1
         },
         "checked": 729,
         "size": 6
@@ -436,7 +436,7 @@
         },
         {
           "name": "sparse_spike_below_min_nnz",
-          "reason_a": "nnz=1 < min_nnz=26",
+          "reason_a": "nnz=1 < min_nnz=32",
           "reason_b": "insufficient non-zero coefficients",
           "rejected_both": true
         },
@@ -457,13 +457,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 172,
+      "fuzz_valid": 12,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "minimize",
       "score_type": "fraction",
-      "verifier_a_ms": 0.019,
-      "verifier_b_ms": 0.045
+      "verifier_a_ms": 0.02,
+      "verifier_b_ms": 0.049
     },
     "F09_constrained_debruijn_cover": {
       "ast_issues": {
@@ -472,13 +472,13 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 50
+        "num": 142
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 32
+          "num": 40
         },
         "checked": 511,
         "size": 8
@@ -495,7 +495,7 @@
         {
           "name": "hidden_forbidden_factor",
           "reason_a": "forbidden factor at index 2",
-          "reason_b": "forbidden factor [1, 0, 1] found",
+          "reason_b": "forbidden factor [0, 0, 2] found",
           "rejected_both": true
         },
         {
@@ -506,7 +506,7 @@
         },
         {
           "name": "out_of_alphabet_symbol",
-          "reason_a": "word[1]=2 out of alphabet [0,1]",
+          "reason_a": "word[1]=3 out of alphabet [0,2]",
           "reason_b": "invalid symbol in word",
           "rejected_both": true
         }
@@ -515,13 +515,13 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 49,
+      "fuzz_valid": 58,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "maximize",
       "score_type": "int",
-      "verifier_a_ms": 0.017,
-      "verifier_b_ms": 0.018
+      "verifier_a_ms": 0.019,
+      "verifier_b_ms": 0.022
     },
     "F10_frac_chromatic_dual_cert": {
       "ast_issues": {
@@ -530,13 +530,13 @@
       },
       "baseline_score": {
         "den": 1,
-        "num": 17
+        "num": 14
       },
       "baseline_valid": true,
       "brute_force_small": {
         "best_score": {
           "den": 1,
-          "num": 6
+          "num": 7
         },
         "checked": 125,
         "size": 5
@@ -558,13 +558,13 @@
         },
         {
           "name": "unreduced_fraction",
-          "reason_a": "class 0 weight [8,2] not reduced",
+          "reason_a": "class 0 weight [2,2] not reduced",
           "reason_b": "weight not in lowest terms",
           "rejected_both": true
         },
         {
           "name": "subtle_undercoverage_1_over_100",
-          "reason_a": "vertex 0 under-covered: 399/100 < 4",
+          "reason_a": "vertex 0 under-covered: 99/100 < 1",
           "reason_b": "vertex 0 coverage insufficient",
           "rejected_both": true
         }
@@ -573,32 +573,32 @@
       "fakes_total": 4,
       "fuzz_divergences": 0,
       "fuzz_total": 500,
-      "fuzz_valid": 25,
+      "fuzz_valid": 28,
       "generator_deterministic": true,
       "ok": true,
       "score_direction": "minimize",
       "score_type": "fraction",
-      "verifier_a_ms": 0.098,
-      "verifier_b_ms": 0.038
+      "verifier_a_ms": 0.092,
+      "verifier_b_ms": 0.037
     }
   },
   "fuzz_per_family": 500,
   "summary": {
     "all_passed": true,
     "ast_stdlib_zero_float_issues": 0,
-    "brute_force_states_checked": 13345,
-    "elapsed_seconds": 0.597,
+    "brute_force_states_checked": 184869,
+    "elapsed_seconds": 0.678,
     "fakes_rejected": 40,
     "fakes_total": 40,
     "families_count": 10,
     "fuzz_divergences": 0,
     "fuzz_total": 5000,
-    "harness_receipt_sha256": "6302fe288fe1dd5ab554fbcf64ea4e312318ff069ecede15267e2ef01ec1f52e",
+    "harness_receipt_sha256": "af790123a6e35759c095c89030a34ba2b0d619545edc9d1fbe75d3316c7950c6",
     "harness_receipt_valid": true,
     "private_seeds_commitment_valid": true,
     "private_seeds_no_plaintext_leak": true,
     "private_vault_checked": true,
     "verifiers_audited": 20
   },
-  "timestamp_utc": "2026-12-08T08:19:16Z"
+  "timestamp_utc": "2026-12-09T18:30:52Z"
 }

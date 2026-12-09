@@ -1,4 +1,4 @@
-"""Unified OpenConstruct-10 evaluation harness (100% Python stdlib).
+"""Unified ZeroFloat-Bench evaluation harness (100% Python stdlib).
 
 Evaluates a JSON submission bundle across all 10 families using BOTH verifier_a
 and verifier_b, enforces zero divergence, and emits a canonical SHA-256 receipt
@@ -123,8 +123,8 @@ def evaluate_bundle(bundle: dict[str, Any], require_all: bool = False) -> dict[s
         }
 
     receipt_body = {
-        "schema": "openconstruct-10.receipt.v1",
-        "benchmark": "OpenConstruct-10",
+        "schema": "zerofloat-bench.receipt.v1",
+        "benchmark": "ZeroFloat-Bench",
         "candidate_id": candidate_id,
         "evaluated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "evaluated_families": len(per_family),
@@ -159,11 +159,11 @@ def build_baseline_bundle() -> dict[str, Any]:
             "size": spec.dev_size,
             "payload": payload,
         }
-    return {"candidate_id": "openconstruct10-naive-baseline", "submissions": subs}
+    return {"candidate_id": "zerofloat10-naive-baseline", "submissions": subs}
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="OpenConstruct-10 unified evaluation harness")
+    parser = argparse.ArgumentParser(description="ZeroFloat-Bench unified evaluation harness")
     parser.add_argument("--input", type=Path, help="Path to submission bundle JSON")
     parser.add_argument("--output", type=Path, help="Path to write signed SHA-256 receipt JSON")
     parser.add_argument("--run-baseline", action="store_true", help="Build and evaluate naive baseline bundle")

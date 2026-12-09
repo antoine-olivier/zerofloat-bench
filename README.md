@@ -1,10 +1,10 @@
-# OpenConstruct-10
+# ZeroFloat-Bench
 
-**OpenConstruct-10** is a suite of **10 seed-parameterized, non-saturable constructive mathematical problem families** with **100% exact mechanical verification** (pure Python stdlib, `int` / `fractions.Fraction`, zero floating-point arithmetic).
+**ZeroFloat-Bench** is a suite of **10 seed-parameterized, non-saturable constructive mathematical problem families** with **100% exact mechanical verification** (pure Python stdlib, `int` / `fractions.Fraction`, zero floating-point arithmetic).
 
-## Why OpenConstruct-10?
+## Why ZeroFloat-Bench?
 
-Static single-answer math benchmarks saturate quickly and suffer from training-set contamination. OpenConstruct-10 follows four frontier-eval design principles:
+Static single-answer math benchmarks saturate quickly and suffer from training-set contamination. ZeroFloat-Bench follows four frontier-eval design principles:
 
 1. **Explicit constructive submissions**: Candidates output a concrete mathematical object (integer set, edge-colored graph, Lee-metric code, integer sequence, sparse ternary matrix, integer grid packing, permutation, ternary polynomial, constrained word, or rational independent-set cover).
 2. **Exact, zero-float dual verification**: Every family ships **two algorithmically independent verifiers** (`verifier_a.py` and `verifier_b.py`) in 100% Python stdlib (`int` / `Fraction`), audited via AST for zero floats and fail-closed on every type/schema anomaly (`bool`-as-`int`, `NaN`, duplicates, extra keys, cap overflow).

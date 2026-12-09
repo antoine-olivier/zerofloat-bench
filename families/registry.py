@@ -1,4 +1,4 @@
-"""Canonical registry of all 10 OpenConstruct-10 families."""
+"""Canonical registry of all 10 ZeroFloat-Bench families."""
 
 from __future__ import annotations
 

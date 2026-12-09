@@ -1,4 +1,4 @@
-# OpenConstruct-10 — Pass 3: Literature, Prior-Art & Non-Contamination Audit
+# ZeroFloat-Bench — Pass 3: Literature, Prior-Art & Non-Contamination Audit
 
 - **Date**: 2026-12-08
 - **Method**: 10 targeted `search_web` queries covering OEIS, arXiv, and existing constructive/AI-math benchmarks (AlphaEvolve, FrontierMath, DIMACS).

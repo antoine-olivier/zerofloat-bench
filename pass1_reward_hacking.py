@@ -1,4 +1,4 @@
-"""Pass 1: Hostile Reward-Hacking & DoS Red-Team Audit on all 20 OpenConstruct-10 verifiers."""
+"""Pass 1: Hostile Reward-Hacking & DoS Red-Team Audit on all 20 ZeroFloat-Bench verifiers."""
 
 from __future__ import annotations
 

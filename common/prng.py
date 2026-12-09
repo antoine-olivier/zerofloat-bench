@@ -20,7 +20,7 @@ class DetRNG:
             raise ValueError("domain must be a non-empty str")
         if type(seed) is not int:
             raise TypeError("seed must be a strict int (not bool)")
-        self._prefix = f"OpenConstruct-10|{domain}|{seed}|".encode("utf-8")
+        self._prefix = f"ZeroFloat-Bench|{domain}|{seed}|".encode("utf-8")
         self._counter = 0
 
     def next_u64(self) -> int:

@@ -1,4 +1,4 @@
-"""OpenConstruct-10 full end-to-end reproduction & verification suite (100% stdlib).
+"""ZeroFloat-Bench full end-to-end reproduction & verification suite (100% stdlib).
 
 Runs:
   1. Static AST audit on all 20 verifiers (verifier_a + verifier_b x 10 families):
@@ -293,7 +293,7 @@ def _random_family_candidate(fam_id: str, inst: dict[str, Any], rng: DetRNG) -> 
 def run_all(fuzz_per_family: int = 500, private_vault: Path | None = None) -> dict[str, Any]:
     t_start = time.perf_counter()
     report: dict[str, Any] = {
-        "benchmark": "OpenConstruct-10",
+        "benchmark": "ZeroFloat-Bench",
         "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "fuzz_per_family": fuzz_per_family,
         "families": {},
@@ -484,14 +484,14 @@ def run_all(fuzz_per_family: int = 500, private_vault: Path | None = None) -> di
 def main() -> int:
     import argparse
 
-    parser = argparse.ArgumentParser(description="OpenConstruct-10 full reproduction suite")
+    parser = argparse.ArgumentParser(description="ZeroFloat-Bench full reproduction suite")
     parser.add_argument("--fuzz", type=int, default=500, help="Differential fuzz cases per family")
     parser.add_argument("--private-vault", type=Path, default=None, help="Optional path to offline private_local_only.json")
     args = parser.parse_args()
 
     report = run_all(fuzz_per_family=args.fuzz, private_vault=args.private_vault)
     s = report["summary"]
-    print(f"OpenConstruct-10 reproduce.py: all_passed={s['all_passed']} ({s['elapsed_seconds']}s)")
+    print(f"ZeroFloat-Bench reproduce.py: all_passed={s['all_passed']} ({s['elapsed_seconds']}s)")
     print(f"  Families: {s['families_count']}/10 | AST issues: {s['ast_stdlib_zero_float_issues']}")
     print(f"  Fakes rejected: {s['fakes_rejected']}/{s['fakes_total']}")
     print(f"  Fuzz differential: {s['fuzz_total']} tested, {s['fuzz_divergences']} divergences")
