@@ -1,6 +1,8 @@
 # ZeroFloat-Bench
 
-**ZeroFloat-Bench** is a suite of **10 seed-parameterized, non-saturable constructive mathematical problem families** with **100% exact mechanical verification** (pure Python stdlib, `int` / `fractions.Fraction`, zero floating-point arithmetic).
+Most math benchmarks for AI run out of room quickly or leak into training data. **ZeroFloat-Bench** generates fresh constructive math puzzles from any seed and checks every answer using exact integer or rational arithmetic, with zero floating-point rounding. Every problem family ships two independent Python verifiers with zero external dependencies.
+
+**Technical scope:** A suite of **10 seed-parameterized, non-saturable constructive mathematical problem families** with **100% exact mechanical verification** (pure Python stdlib, `int` / `fractions.Fraction`, zero floating-point arithmetic).
 
 ## Why ZeroFloat-Bench?
 
@@ -56,4 +58,4 @@ python benchmark_solvers.py
 
 ## License
 
-MIT License — see [`LICENSE`](LICENSE).
+MIT License (see [`LICENSE`](LICENSE)).
